@@ -20,13 +20,17 @@ Examples of UI elements that impede cognitive-demanding activities:
 
 ## Exploration/experimentation
 
-(This need applies foremost to the software engineers) They engage into activities that require a lot of exploration and experimentation, so the computing environment should not make it hard.
+(This need applies foremost to the software engineers)
+
+They engage into activities that require a lot of exploration and experimentation, so the computing environment should not make it hard.
 
 Examples of environments that impede exploration:
 - Perceptible delays on UI navigation
 - "Helpful" UIs, such as self-reordering menus or window lists.
 
 ## Rich, dynamic hardware environment
+
+(This need applies to all computer users, not necessarily those 5de targets)
 
 All the needs above are easily covered by an old Unix-style X11 WM running on a modern desktop PC. However classic Unix environments were quite static.
 
