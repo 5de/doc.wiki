@@ -39,7 +39,6 @@ There are services applications may provide by themselves, however having a sing
 | Application launcher | macOS Spotlight, Dock | GNOME Dock, KDE main menu, `dmenu` | systemd |
 | Notifications | FIXME | FIXME | FIXME (what does GNOME use?) |
 | Secrets | macOS Keychain | GNOME keyring | maybe `pass` |
-| Clocks | macOS clock | FIXME | -- |
 
 ## Tangential
 
@@ -48,3 +47,4 @@ There are services applications may provide by themselves, however having a sing
 | Backup | Time Machine | FIXME | FIXME |
 | File Manager | Finder | Nautilus | -- |
 | FTS | macOS Spotlight | -- | -- |
+| Clocks | macOS clock | FIXME | -- |
