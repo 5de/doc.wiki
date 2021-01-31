@@ -1,0 +1,26 @@
+5de targets seasoned computer users. This is a group of people with a relatively uncommon set of needs.
+
+## Habit formation
+
+They use a relatively stable toolset, so their computing environment should help developing effective habits.
+
+Examples of environments that break habits:
+- UIs that move elements around for aesthetic purposes (e.g. reordering window lists, menus).
+- UIs with unpredictable reaction delays
+- UIs that allow interrupting user and stealing their mental and input focus
+
+## Cognitive-demanding activities
+
+They engage into cognitive-demanding activities, thus their computing environment should get out of the way.
+
+Examples of UI elements that impede cognitive-demanding activities:
+- Notifications
+- Unpredictable UI delays
+
+## Exploration/experimentation
+
+(This need applies foremost to the software engineers) They engage into activities that require a lot of exploration and experimentation, so the computing environment should not make it hard.
+
+Examples of environments that impede exploration:
+- Perceptible delays on UI navigation
+- "Helpful" UIs, such as self-reordering menus or window lists.
