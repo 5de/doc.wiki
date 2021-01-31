@@ -2,14 +2,49 @@
 
 ## Hardware enablement
 
-* Dynamic network configuration: wi-Fi, Wired networking, VPNs.
-* Bluetooth connectivity
-  * Input devices
-  * Output devices
-*
+| Function | UI examples in other OSes | UI examples in Linux | Linux services |
+| --- | --- | --- | --- |
+| Keyboard/touchpad/mouse configuration | macOS settings applet | GNOME keyboard settings, KDE keyboard settings | libinput, libxkbcommon |
+| Monitors configuration | macOS settings applet | GNOME display settings, KDE display settings, `kanshi` | libdrm, wlroots |
+| Dynamic network configuration | macOS network icon, settings applet| `nmtui`, NM GNOME, KDE applets | NetworkManager |
+| Dynamic Bluetooth configuration: input, audio output | macOS Bluetooth icon, settings applet | Bluetooth applet in GNOME, KDE, `bluetoothctl` | Bluez |
+| Audio settings, routing | macOS audio icon, settings applet | Audio applet in GNOME, KDE, `pavucontrol` | Pulseaudio, Pipewire |
+| Storage management | macOS Finder sidebar, automount, `diskutil` | GNOME, KDE storage manager | udisks |
+| Color management | macOS settings applet | GNOME color settings | FIXME, `colord` |
+| Printing | macOS settings applet, spool app | FIXME | CUPS |
+| Charging | macOS charging icon | FIXME | upower |
 
 ## Application multiplexing
 
-* Window management
+If a computer runs a single application it can monopolize input/output resources. If several applications need to be run simultaneously then some kind of multiplexing is required.
 
-## Cross-application communication
+| Function | UI examples in other OSes | UI examples in Linux | Linux services |
+| --- | --- | --- | --- |
+| Display several applications at once | Quartz Compositor | GNOME shell, KWin, sway, VT | wlroots |
+| Clipboard | -- | -- | wlroots |
+| Status icons | Windows tray | -- | FIXME (what does GNOME use?) |
+
+## Multi-user support
+
+| Function | UI examples in other OSes | UI examples in Linux | Linux services |
+| --- | --- | --- | --- |
+| Seat management | macOS login, user switch screens | VT, GDM | logind |
+
+## Application services
+
+There are services applications may provide by themselves, however having a single provider improves DE UX.
+
+| Function | UI examples in other OSes | UI examples in Linux | Linux services |
+| --- | --- | --- | --- |
+| Application launcher | macOS Spotlight, Dock | GNOME Dock, KDE main menu, `dmenu` | systemd |
+| Notifications | FIXME | FIXME | FIXME (what does GNOME use?) |
+| Secrets | macOS Keychain | GNOME keyring | maybe `pass` |
+| Clocks | macOS clock | FIXME | -- |
+
+## Tangential
+
+| Function | UI examples in other OSes | UI examples in Linux | Linux services |
+| --- | --- | --- | --- |
+| Backup | Time Machine | FIXME | FIXME |
+| File Manager | Finder | Nautilus | -- |
+| FTS | macOS Spotlight | -- | -- |
