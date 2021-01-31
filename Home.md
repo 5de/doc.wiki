@@ -1,4 +1,4 @@
 * [[Needs]]
 * [[Roles]]
-* Design
+* Architecture
   * [[Scope]]
