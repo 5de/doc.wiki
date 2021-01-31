@@ -2,12 +2,13 @@
 
 ## Habit formation
 
-They use a relatively stable toolset, so their computing environment should help developing effective habits.
+They use a relatively stable toolset, so their computing environment should help developing habits.
 
 Examples of environments that break habits:
 - UIs that move elements around for aesthetic purposes (e.g. reordering window lists, menus).
 - UIs with unpredictable reaction delays
 - UIs that allow interrupting user and stealing their mental and input focus
+- Environments that _require_ manual/visual configuration of various elements.
 
 ## Cognitive-demanding activities
 
@@ -24,3 +25,7 @@ Examples of UI elements that impede cognitive-demanding activities:
 Examples of environments that impede exploration:
 - Perceptible delays on UI navigation
 - "Helpful" UIs, such as self-reordering menus or window lists.
+
+## Rich, dynamic hardware environment
+
+All of the above needs are easily covered by an old Unix-style WM runinng on modern desktop PC hardware. However these environments were typically static. Dynamic hardware environment must be supported (networks, input devices, output devices, storage etc).
