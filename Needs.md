@@ -28,4 +28,6 @@ Examples of environments that impede exploration:
 
 ## Rich, dynamic hardware environment
 
-All of the above needs are easily covered by an old Unix-style WM runinng on modern desktop PC hardware. However these environments were typically static. Dynamic hardware environment must be supported (networks, input devices, output devices, storage etc).
+All the needs above are easily covered by an old Unix-style X11 WM running on a modern desktop PC. However classic Unix environments were quite static.
+
+Dynamic hardware environment must be supported (networks, input devices, output devices, storage etc).
