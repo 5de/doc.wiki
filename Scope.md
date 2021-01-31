@@ -16,7 +16,7 @@
 
 ## Application multiplexing
 
-If a computer runs a single application it can monopolize input/output resources. If several applications need to be run simultaneously then some kind of multiplexing is required.
+If a computer runs a single application it can monopolize input/output resources. If several applications need to be run simultaneously then some kind of multiplexing and coordination is required.
 
 | Function | UI examples in other OSes | UI examples in Linux | Linux services |
 | --- | --- | --- | --- |
