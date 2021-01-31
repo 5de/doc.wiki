@@ -30,7 +30,7 @@ Examples of environments that impede exploration:
 
 ## Rich, dynamic hardware environment
 
-(This need applies to all computer users, not necessarily those 5de targets)
+(This need applies to all computer users, not necessarily those whom 5de targets)
 
 All the needs above are easily covered by an old Unix-style X11 WM running on a modern desktop PC. However classic Unix environments were quite static.
 
