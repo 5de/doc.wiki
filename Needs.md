@@ -1,4 +1,4 @@
-5de targets seasoned computer users.
+5de targets seasoned computer users who engage in cognitively demanding activities.
 
 ## Habit formation
 
@@ -10,9 +10,9 @@ Examples of environments that break habits:
 - UIs that allow interrupting user and stealing their mental and input focus
 - Environments that _require_ manual/visual configuration of various elements.
 
-## Cognitive-demanding activities
+## Cognitively demanding activities
 
-They engage into cognitive-demanding activities, thus their computing environment should get out of the way.
+Users engage in cognitively demanding activities, thus their computing environment should get out of the way.
 
 Examples of UI elements that impede cognitive-demanding activities:
 - Notifications
