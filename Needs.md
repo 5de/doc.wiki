@@ -1,4 +1,4 @@
-5de targets seasoned computer users. This is a group of people with a relatively uncommon set of needs.
+5de targets seasoned computer users.
 
 ## Habit formation
 
