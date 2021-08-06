@@ -2,7 +2,7 @@
 
 5DE is a project to develop new desktop environment for Linux.
 
-## What is desktop environment?
+### What is desktop environment?
 
 Desktop environment is a software for desktop (laptop) system that provides a
 graphical interface to run multiple graphical applications, let them interact
@@ -20,7 +20,7 @@ of them seem to hit all the qualities mentioned below as goals:
 - some limit their hardware compatibility list due to political reasons,
 - some are X11-only.
 
-### Goals
+## Goals
 
 The resulting qualities will be pursued actively:
 - Support for wide variety of applications written for Wayland and X11. This
@@ -37,7 +37,7 @@ The resulting qualities will be pursued actively:
   balace will be found empirically.
 - Freeness. The resulting software will be licensed under free software license.
 
-### Indifferents
+## Indifferents
 
 The following qualities are not going to be actively pursued. There is nothing
 wrong with them _per se_, but in a conflict between goals and these qualities
