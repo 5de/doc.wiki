@@ -1,1 +1,17 @@
-FIXME
+- Kernel
+  - DRM
+  - shm
+  - UNIX-domain sockets
+  - FIXME (misha): Fill in everything else
+- Input
+  - libxinput
+  - libxkbcommon
+  - FIXME (misha): Anything else?
+- Graphics rendering
+  - Mesa | NVidia OpenGL/Vulkan
+  - FIXME (misha): Can we do without?
+- Text rendering
+  - fontconfig FIXME(misha): Maybe do without?
+  - freetype (stb_freetype?)
+  - harfbuzz | Pango | libraqm
+  - FIXME (misha): do RTL / complex scripts need more stuff?
