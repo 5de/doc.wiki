@@ -6,7 +6,7 @@
 - Input
   - libxinput
   - libxkbcommon
-  - FIXME (misha): Anything else?
+  - FIXME (misha): Anything else? What do we do for input methods
 - Graphics rendering
   - Mesa | NVidia OpenGL/Vulkan
   - FIXME (misha): Can we do without?
