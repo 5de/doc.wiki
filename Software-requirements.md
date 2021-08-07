@@ -2,6 +2,7 @@
   - DRM
   - shm
   - UNIX-domain sockets
+  - evdev
   - FIXME (misha): Fill in everything else
 - Input
   - libxinput
