@@ -1,3 +1,7 @@
+## CPU
+
+64-bit address space.
+
 ## GPU
 
 - Intel GPU
