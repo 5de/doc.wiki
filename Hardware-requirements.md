@@ -14,7 +14,3 @@ FIXME(dottedmag): Set the lowest versions of Intel/AMD/NVidia GPUs
 ## Memory
 
 FIXME
-
-## CPU
-
-FIXME
