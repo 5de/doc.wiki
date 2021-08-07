@@ -1,8 +1,6 @@
-# Kickoff
-
 5DE is a project to develop new desktop environment for Linux.
 
-### What is desktop environment?
+## What is desktop environment?
 
 Desktop environment is software for desktop (laptop) that provides a
 graphical interface to run multiple graphical applications, let them interact
@@ -11,7 +9,7 @@ and to manipulate various computer hardware.
 Window manager is a subset of desktop environment, providing only application
 multiplexing and not bothering with hardware control.
 
-### Why new desktop environment?
+## Why new desktop environment?
 
 There are many desktop environments and window managers for Linux, however none
 of them seem to hit all the goals specified below:
@@ -37,7 +35,7 @@ The resulting qualities will be pursued actively:
   balance will be found empirically.
 - Freeness. The resulting software will be licensed under free software license.
 
-## Indifferents
+## Non-goals
 
 The following qualities are not going to be actively pursued. There is nothing
 wrong with them _per se_, but in a conflict between goals and these qualities
