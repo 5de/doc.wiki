@@ -22,6 +22,7 @@ If a computer runs a single application it can monopolize input/output resources
 | --- | --- | --- | --- |
 | Display several applications at once | Quartz Compositor | GNOME shell, KWin, sway, VT | wlroots |
 | Clipboard | -- | -- | wlroots |
+| D&D | -- | -- | wlroots |
 | Status icons | Windows tray | -- | FIXME (what does GNOME use?) |
 
 ## Multi-user support
