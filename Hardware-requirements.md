@@ -7,7 +7,7 @@
 - Intel GPU
 - AMD GPU
 - NVidia GPU
-- Apple GPU
+- Apple GPU (M1+)
 
 FIXME(dottedmag): Set the lowest versions of Intel/AMD/NVidia GPUs
 
