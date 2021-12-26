@@ -9,15 +9,6 @@ and to manipulate various computer hardware.
 Window manager is a subset of desktop environment, providing only application
 multiplexing and not bothering with hardware control.
 
-## Why new desktop environment?
-
-There are many desktop environments and window managers for Linux, however none
-of them seem to hit all the goals specified below:
-- some compromise ergonomics or speed trying to be user-friendly or glitzy,
-- some do not provide hardware manipulation component,
-- some limit their hardware compatibility list due to political reasons,
-- some are X11-only.
-
 ## Goals
 
 The resulting qualities will be pursued actively:
