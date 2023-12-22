@@ -5,7 +5,7 @@
 | Function | UI examples in other OSes | UI examples in Linux | Linux services |
 | --- | --- | --- | --- |
 | Keyboard/touchpad/mouse configuration | macOS settings applet | GNOME keyboard settings, KDE keyboard settings | libinput, libxkbcommon |
-| Advanced input configuration | Manufacturer's apps | solaar, logiops | missing |
+| Advanced input configuration | Manufacturer's apps | solaar, logiops | logid |
 | Thunderbolt | ? | boltctl | libbolt |
 | Monitors configuration | macOS settings applet | GNOME display settings, KDE display settings, `kanshi` | libdrm, wlroots |
 | Dynamic network configuration | macOS network icon, settings applet| `nmtui`, NM GNOME, KDE applets | NetworkManager |
