@@ -9,7 +9,7 @@
 | Dynamic network configuration | macOS network icon, settings applet| `nmtui`, NM GNOME, KDE applets | NetworkManager |
 | Dynamic Bluetooth configuration: input, audio output | macOS Bluetooth icon, settings applet | Bluetooth applet in GNOME, KDE, `bluetoothctl` | Bluez |
 | Audio settings, routing | macOS audio icon, settings applet | Audio applet in GNOME, KDE, `pavucontrol` | Pulseaudio, Pipewire |
-| Storage management | macOS Finder sidebar, automount, `diskutil` | GNOME, KDE storage manager | udisks |
+| Storage management | macOS Finder sidebar, automount, `diskutil`, FileVault | GNOME, KDE storage manager, ? | udisks, luks |
 | Color management | macOS settings applet | GNOME color settings | FIXME, `colord` |
 | Printing | macOS settings applet, spool app | FIXME | CUPS |
 | Charging | macOS charging icon | FIXME | upower |
