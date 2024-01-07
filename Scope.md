@@ -27,6 +27,8 @@ If a computer runs a single application it can monopolize input/output resources
 | Clipboard | -- | -- | wlroots |
 | D&D | -- | -- | wlroots |
 | Status icons | Windows tray | -- | FIXME (what does GNOME use?) |
+| Lock screen | Quartz lock screen | swaylock | ? |
+| Login screen | Quarts login screen | gdm | ? |
 
 ## Multi-user support
 
