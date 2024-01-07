@@ -23,17 +23,12 @@ If a computer runs a single application it can monopolize input/output resources
 
 | Function | UI examples in other OSes | UI examples in Linux | Linux services |
 | --- | --- | --- | --- |
-| Display several applications at once | Quartz Compositor | GNOME shell, KWin, sway, VT | wlroots |
+| Display several applications at once | Quartz Compositor | GNOME shell, KWin, sway(+swaybg), VT | wlroots |
 | Clipboard | -- | -- | wlroots |
 | D&D | -- | -- | wlroots |
 | Status icons | Windows tray | -- | FIXME (what does GNOME use?) |
-| Lock screen | Quartz lock screen | swaylock | ? |
-| Login screen | Quarts login screen | gdm | ? |
-
-## Multi-user support
-
-| Function | UI examples in other OSes | UI examples in Linux | Linux services |
-| --- | --- | --- | --- |
+| Screen lock | macOS lock screen | swaylock | ? |
+| Login screen | macOS login screen | gdm | ? |
 | Seat management | macOS login, user switch screens | VT, GDM | logind |
 
 ## Application services
